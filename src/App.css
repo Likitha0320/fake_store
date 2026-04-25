@@ -1,0 +1,4 @@
+.app-shell {
+  width: min(1100px, 100% - 2rem);
+  margin: 1.5rem auto 3rem;
+}
